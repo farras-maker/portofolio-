@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farras - Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Farras<span>.</span></a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HOME ===== -->
+  <section id="home" class="section home-section">
+    <div class="home-container">
+      <div class="home-img-wrapper">
+        <img src="images/assets/profile.jpg" alt="Foto Profil Nasihul" class="home-img" />
+      </div>
+      <div class="home-content">
+        <p class="home-greeting">Halo, Saya</p>
+        <h1 class="home-name">Farras <span>Amin</span></h1>
+        <p class="home-profession">Web Developer &amp; UI Designer</p>
+        <p class="home-intro">
+          Mahasiswa Informatika yang bersemangat membangun pengalaman web yang
+          modern, responsif, dan bermakna.
+        </p>
+        <div class="home-buttons">
+          <a href="#portfolio" class="btn btn-primary">Lihat Portfolio</a>
+          <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-grid">
+        <div class="about-img-wrapper">
+          <img src="images/assets/profile.jpg" alt="About Nasihul" class="about-img" />
+        </div>
+        <div class="about-content">
+          <h3>Biodata Singkat</h3>
+          <table class="biodata-table">
+            <tr><td>Nama</td><td>:</td><td>Muhammad Farras</td></tr>
+            <tr><td>TTL</td><td>:</td><td>Mataram, 20 Juli 2006</td></tr>
+            <tr><td>Jenis Kelamin</td><td>:</td><td>Laki-laki</td></tr>
+            <tr><td>Alamat</td><td>:</td><td>Mataram, NTB</td></tr>
+            <tr><td>Email</td><td>:</td><td>Farzdimari@email.com</td></tr>
+          </table>
+
+          <h3 class="mt">Riwayat Pendidikan</h3>
+          <div class="edu-list">
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div>
+                <strong>Universitas Bumigora</strong>
+                <p>S1 Informatika · 2024 – Sekarang</p>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div>
+                <strong>SMA Negeri 3 Mataram</strong>
+                <p>IPA · 2021 – 2024</p>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div>
+                <strong>SMP Negeri 21 Mataram</strong>
+                <p>2018 – 2021</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="mt">Deskripsi Diri</h3>
+          <p class="about-desc">
+            Saya adalah mahasiswa Informatika semester II yang memiliki minat besar
+            di bidang pengembangan web dan desain antarmuka. Saya senang belajar
+            teknologi baru dan menerapkannya dalam proyek nyata.
+          </p>
+
+          <h3 class="mt">Tujuan Karier</h3>
+          <p class="about-desc">
+            Menjadi seorang Full Stack Web Developer profesional yang mampu
+            menciptakan aplikasi web berkualitas tinggi dan berdampak positif bagi
+            masyarakat.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <div class="skills-grid">
+        <div class="skills-col">
+          <h3>Kemampuan Teknis</h3>
+          <div class="skill-item">
+            <div class="skill-label"><span>HTML5</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>CSS3</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>JavaScript</span><span>75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>UI/UX Design</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+        </div>
+        <div class="skills-col">
+          <h3>Kemampuan Non-Teknis</h3>
+          <div class="skill-item">
+            <div class="skill-label"><span>Public Speaking</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Teamwork</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Problem Solving</span><span>78%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Manajemen Waktu</span><span>75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <h2 class="section-title">My <span>Portfolio</span></h2>
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card">
+          <div class="portfolio-img-wrap">
+            <img src="images/assets/project1.jpg" alt="Project 1" />
+            <div class="portfolio-overlay">
+              <a href="#" class="btn btn-sm">Lihat Detail</a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Website Toko Online</h3>
+            <p>Website e-commerce sederhana dengan fitur keranjang belanja dan halaman produk.</p>
+            <div class="portfolio-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-img-wrap">
+            <img src="images/assets/project2.jpg" alt="Project 2" />
+            <div class="portfolio-overlay">
+              <a href="#" class="btn btn-sm">Lihat Detail</a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Aplikasi To-Do List</h3>
+            <p>Aplikasi manajemen tugas harian dengan fitur tambah, hapus, dan tandai selesai.</p>
+            <div class="portfolio-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-img-wrap">
+            <img src="images/assets/project3.jpg" alt="Project 3" />
+            <div class="portfolio-overlay">
+              <a href="#" class="btn btn-sm">Lihat Detail</a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Landing Page Kafe</h3>
+            <p>Desain halaman utama kafe modern dengan galeri foto dan form reservasi.</p>
+            <div class="portfolio-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-img-wrap">
+            <img src="images/assets/project4.jpg" alt="Project 4" />
+            <div class="portfolio-overlay">
+              <a href="#" class="btn btn-sm">Lihat Detail</a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Website Portofolio</h3>
+            <p>Website personal portfolio responsif menggunakan HTML, CSS, dan JavaScript murni.</p>
+            <div class="portfolio-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Experience &amp; <span>Achievement</span></h2>
+      <div class="exp-grid">
+
+        <div class="exp-col">
+          <h3>Pengalaman Organisasi</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Anggota BEM Fakultas</h4>
+                <span class="timeline-date">2024 – Sekarang</span>
+                <p>Divisi Pendidikan dan Pengembangan SDM Universitas Bumigora.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Ketua OSIS SMA</h4>
+                <span class="timeline-date">2022 – 2023</span>
+                <p>Memimpin organisasi siswa SMA Negeri 3 Mataram.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-col">
+          <h3>Sertifikat &amp; Prestasi</h3>
+          <div class="cert-list">
+            <div class="cert-item">
+              <div class="cert-icon">🏆</div>
+              <div>
+                <h4>Juara 1 Web Design Competition</h4>
+                <span>Lomba IT tingkat Provinsi NTB · 2023</span>
+              </div>
+            </div>
+            <div class="cert-item">
+              <div class="cert-icon">📜</div>
+              <div>
+                <h4>Sertifikat HTML & CSS Dasar</h4>
+                <span>Dicoding Indonesia · 2024</span>
+              </div>
+            </div>
+            <div class="cert-item">
+              <div class="cert-icon">📜</div>
+              <div>
+                <h4>Sertifikat JavaScript Pemula</h4>
+                <span>Dicoding Indonesia · 2024</span>
+              </div>
+            </div>
+            <div class="cert-item">
+              <div class="cert-icon">🥇</div>
+              <div>
+                <h4>Siswa Berprestasi</h4>
+                <span>SMA Negeri 3 Mataram · 2023</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <h3>Informasi Kontak</h3>
+          <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <div>
+              <strong>Email</strong>
+              <p>nasihul@email.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📱</span>
+            <div>
+              <strong>Nomor Telepon</strong>
+              <p>+62 812-3456-7890</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Lokasi</strong>
+              <p>Mataram, Nusa Tenggara Barat</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="GitHub">GitHub</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Nama</label>
+              <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" />
+              <span class="error-msg" id="name-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="Masukkan email Anda" />
+              <span class="error-msg" id="email-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda (min. 10 karakter)"></textarea>
+              <span class="error-msg" id="message-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Kirim Pesan</button>
+            <div class="form-success" id="form-success">
+              ✅ Pesan berhasil dikirim! Terima kasih.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2025 Muhammad Farras. All rights reserved.</p>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
